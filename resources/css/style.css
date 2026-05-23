@@ -1,0 +1,24 @@
+.card-hover {
+    transition: all 0.3s ease;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.card-hover:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.card img {
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.btn-danger {
+    background-color: #ff0000;
+    border: none;
+}
+
+.btn-danger:hover {
+    background-color: #cc0000;
+}
